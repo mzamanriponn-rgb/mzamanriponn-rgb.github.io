@@ -86,7 +86,7 @@ section{padding:clamp(70px,11vw,150px) clamp(20px,6vw,90px);position:relative}
 
 /* work scenes */
 .scenes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
-.scene{background:var(--bg2);padding:clamp(26px,3.4vw,46px);min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;transition:background .4s}
+.scene{background:var(--bg2);padding:clamp(26px,3.4vw,46px);min-height:340px;display:flex;flex-direction:column;justify-content:flex-start;padding-top:clamp(110px,11vw,150px);position:relative;overflow:hidden;transition:background .4s}
 .scene::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 80% 0%,var(--g,rgba(47,138,148,.25)),transparent 70%);opacity:.7;transition:opacity .4s}
 .scene:hover::before{opacity:1}
 .scene>*{position:relative}
@@ -121,7 +121,7 @@ section{padding:clamp(70px,11vw,150px) clamp(20px,6vw,90px);position:relative}
 .empty-note{font-size:14px;color:var(--mute);margin-top:18px}
 footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:var(--mute);font-size:14px}
 
-@media (max-width:640px){nav ul{display:none}.scene{min-height:280px}.pr li{gap:14px}}
+@media (max-width:640px){nav ul{display:none}.scene{min-height:280px;padding-top:100px}.pr li{gap:14px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.bar{display:none}}
 </style>
 </head>
@@ -154,8 +154,8 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
   <div class="sh rv"><span class="no">০১</span><h2>আমার কাজ</h2><span class="ln"></span></div>
   <div class="scenes">
     <article class="scene s1 rv"><span class="n">১</span>
-      <h3>তদন্ত ও রহস্য</h3>
-      <p>সাসপেন্স আর তথ্যের মিশেলে ঘটনার ভেতরের গল্প। অভিযোগ আর প্রমাণ আলাদা করে দেখানোই আমার শর্ত।</p></article>
+      <h3>নাট্যকলা প্রশিক্ষক</h3>
+      <p>বাংলাদেশ শিশু একাডেমিতে নাট্যকলা প্রশিক্ষক হিসেবে আছি। শিশুদের নাটক আর মঞ্চের সঙ্গে পরিচয় করানো আমার কাজ।</p></article>
     <article class="scene s2 rv" style="transition-delay:.12s"><span class="n">২</span>
       <h3>ব্যাখ্যামূলক ভিডিও</h3>
       <p>জটিল খবর, প্রযুক্তি আর বিজ্ঞানের বিষয় সহজ ভাষায়, ছবি আর অ্যানিমেশনসহ।</p></article>
