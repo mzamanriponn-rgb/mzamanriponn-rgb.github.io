@@ -126,6 +126,20 @@ section{padding:clamp(70px,11vw,150px) clamp(20px,6vw,90px);position:relative}
 .lb img{max-width:100%;max-height:100%;box-shadow:0 0 80px rgba(0,0,0,.8)}
 @media (max-width:860px){.nt{grid-template-columns:1fr}}
 
+/* film */
+.film{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.vid{position:relative;aspect-ratio:16/9;background:radial-gradient(80% 90% at 30% 20%,rgba(227,166,91,.22),#0b0c10 70%);border:1px solid var(--line);overflow:hidden;box-shadow:0 0 70px rgba(47,138,148,.14)}
+.vid img,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.vid .play{position:absolute;inset:0;width:100%;height:100%;background:transparent;border:0;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.vid .play i{width:84px;height:84px;border-radius:50%;background:rgba(10,10,12,.66);border:2px solid var(--amber);display:flex;align-items:center;justify-content:center;transition:.3s}
+.vid .play i::after{content:"";margin-left:6px;border-left:24px solid var(--amber);border-top:14px solid transparent;border-bottom:14px solid transparent}
+.vid .play:hover i{background:var(--amber);transform:scale(1.07)}
+.vid .play:hover i::after{border-left-color:#111}
+.film .tx .k{display:inline-block;font-size:14px;color:#111;background:var(--amber);padding:5px 12px;margin-bottom:18px;font-weight:700}
+.film .tx h3{font-size:clamp(26px,3.2vw,42px);line-height:1.25;font-weight:800;margin-bottom:16px}
+.film .tx p{color:var(--mute);font-size:17.5px;line-height:1.8;margin-bottom:14px}
+@media (max-width:860px){.film{grid-template-columns:1fr}}
+
 /* channels */
 .chs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
 .ch{border:1px solid var(--line);padding:clamp(26px,3vw,42px);background:linear-gradient(160deg,var(--bg2),#090a0d);position:relative;transition:.3s}
@@ -162,7 +176,7 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
 
 <nav>
   <a class="logo" href="#top">MoniruZZaman Ripon</a>
-  <ul><li><a href="#notice">নোটিশ</a></li><li><a href="#work">কাজ</a></li><li><a href="#theatre">নাট্য</a></li><li><a href="#channels">চ্যানেল</a></li><li><a href="#principles">নীতি</a></li><li><a href="#contact">যোগাযোগ</a></li></ul>
+  <ul><li><a href="#notice">নোটিশ</a></li><li><a href="#work">কাজ</a></li><li><a href="#theatre">নাট্য</a></li><li><a href="#film">শর্টফিল্ম</a></li><li><a href="#channels">চ্যানেল</a></li><li><a href="#principles">নীতি</a></li><li><a href="#contact">যোগাযোগ</a></li></ul>
 </nav>
 
 <header class="hero" id="top">
@@ -239,8 +253,24 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
   </div>
 </section>
 
+<section id="film">
+  <div class="sh rv"><span class="no">০৩</span><h2>অভিনীত শর্টফিল্ম</h2><span class="ln"></span></div>
+  <div class="film">
+    <div class="vid rv" id="vid">
+      <img alt="" id="vthumb" src="https://i.ytimg.com/vi/6llGRhyyHds/hqdefault.jpg" onerror="this.style.display='none'">
+      <button class="play" id="vplay" type="button" aria-label="ভিডিও চালান"><i></i></button>
+    </div>
+    <div class="tx rv" style="transition-delay:.12s">
+      <span class="k">শর্টফিল্ম</span>
+      <h3>হলুদ খামে বুড়িগঙ্গা</h3>
+      <p>আমার অভিনীত শর্টফিল্ম।</p>
+      <a class="btn" href="https://www.youtube.com/watch?v=6llGRhyyHds" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a>
+    </div>
+  </div>
+</section>
+
 <section id="channels">
-  <div class="sh rv"><span class="no">০৩</span><h2>আমার চ্যানেল</h2><span class="ln"></span></div>
+  <div class="sh rv"><span class="no">০৪</span><h2>আমার চ্যানেল</h2><span class="ln"></span></div>
   <div class="chs">
     <article class="ch rv"><span class="k">Channel</span><h3>ABD News</h3>
       <p>সংবাদ, তদন্ত আর ব্যাখ্যামূলক গল্পের চ্যানেল।</p>
@@ -252,7 +282,7 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
 </section>
 
 <section id="principles">
-  <div class="sh rv"><span class="no">০৪</span><h2>আমার নীতি</h2><span class="ln"></span></div>
+  <div class="sh rv"><span class="no">০৫</span><h2>আমার নীতি</h2><span class="ln"></span></div>
   <ul class="pr">
     <li class="rv"><i>I</i><span><b>শিশু-কিশোরদের নিয়ে</b> শিশু হয়ে গিয়ে থিয়েটার চর্চা করি।</span></li>
     <li class="rv"><i>II</i><span><b>শিশু-কিশোরদের সাথে কাজ করতেই</b> নির্মল আনন্দ পাই।</span></li>
@@ -310,6 +340,11 @@ var LINKS={whatsapp:"https://wa.me/8801854601801",email:"mzaman.riponn"+"@"+"gma
   b.addEventListener("click",function(){i.src=b.querySelector("img").src;l.classList.add("on")});
   l.addEventListener("click",function(){l.classList.remove("on")});
   document.addEventListener("keydown",function(e){if(e.key==="Escape")l.classList.remove("on")});})();
+(function(){var p=document.getElementById("vplay"),v=document.getElementById("vid");
+  p.addEventListener("click",function(){var f=document.createElement("iframe");
+    f.src="https://www.youtube-nocookie.com/embed/6llGRhyyHds?autoplay=1&rel=0";
+    f.title="হলুদ খামে বুড়িগঙ্গা";f.allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;
+    v.innerHTML="";v.appendChild(f)});})();
 </script>
 </body>
 </html>
