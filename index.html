@@ -95,6 +95,22 @@ section{padding:clamp(70px,11vw,150px) clamp(20px,6vw,90px);position:relative}
 .scene p{color:var(--mute);font-size:16.5px;line-height:1.7}
 .s1{--g:rgba(201,85,61,.28)}.s2{--g:rgba(47,138,148,.3)}.s3{--g:rgba(227,166,91,.28)}
 
+/* theatre */
+.edu{border:1px solid var(--line);border-left:3px solid var(--amber);background:linear-gradient(120deg,var(--bg2),#090a0d);padding:clamp(22px,3vw,38px);margin-bottom:26px}
+.edu .k{font-size:13px;letter-spacing:.18em;color:var(--teal)}
+.edu h3{font-size:clamp(22px,2.6vw,32px);margin:8px 0 6px;font-weight:700}
+.edu p{color:var(--mute);font-size:17px}
+.th{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
+.thc{background:var(--bg2);padding:clamp(24px,3vw,38px);position:relative;overflow:hidden}
+.thc::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 50% at 85% 0%,var(--g,rgba(47,138,148,.22)),transparent 70%);opacity:.7;pointer-events:none}
+.thc>*{position:relative}
+.thc h3{font-size:22px;margin-bottom:14px;color:var(--amber);font-weight:700}
+.thc li{list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:11px 0;border-top:1px solid var(--line);font-size:17.5px;line-height:1.45}
+.thc li:first-of-type{border-top:0}
+.thc li em{font-style:normal;color:var(--mute);font-size:15px;white-space:nowrap}
+.thc li small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+.t1{--g:rgba(201,85,61,.26)}.t2{--g:rgba(47,138,148,.28)}.t3{--g:rgba(227,166,91,.26)}.t4{--g:rgba(120,110,190,.22)}
+
 /* channels */
 .chs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
 .ch{border:1px solid var(--line);padding:clamp(26px,3vw,42px);background:linear-gradient(160deg,var(--bg2),#090a0d);position:relative;transition:.3s}
@@ -131,7 +147,7 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
 
 <nav>
   <a class="logo" href="#top">MoniruZZaman Ripon</a>
-  <ul><li><a href="#work">কাজ</a></li><li><a href="#channels">চ্যানেল</a></li><li><a href="#principles">নীতি</a></li><li><a href="#contact">যোগাযোগ</a></li></ul>
+  <ul><li><a href="#work">কাজ</a></li><li><a href="#theatre">নাট্য</a></li><li><a href="#channels">চ্যানেল</a></li><li><a href="#principles">নীতি</a></li><li><a href="#contact">যোগাযোগ</a></li></ul>
 </nav>
 
 <header class="hero" id="top">
@@ -165,8 +181,37 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
   </div>
 </section>
 
+<section id="theatre">
+  <div class="sh rv"><span class="no">০২</span><h2>নাট্যজীবন</h2><span class="ln"></span></div>
+  <div class="edu rv"><span class="k">শিক্ষা</span>
+    <h3>ঢাকা বিশ্ববিদ্যালয়</h3>
+    <p>থিয়েটার অ্যান্ড পারফরম্যান্স স্টাডিজ বিভাগ থেকে স্নাতক ও স্নাতকোত্তর।</p></div>
+  <div class="th">
+    <article class="thc t1 rv"><h3>নাট্যরূপায়ন</h3><ul>
+      <li><span>নীল দংশন<small>সৈয়দ শামসুল হকের উপন্যাস</small></span><em>২০১৮</em></li>
+      <li><span>মহাপতঙ্গ<small>আবু ইসহাকের উপন্যাস</small></span><em>২০২৬</em></li></ul></article>
+    <article class="thc t2 rv" style="transition-delay:.1s"><h3>অভিনীত নাটক</h3><ul>
+      <li><span>রিভেঞ্জ</span><em>২০১৪</em></li>
+      <li><span>শেক্সপিয়ার সপ্তক</span><em>২০১৬</em></li>
+      <li><span>দ্য বেন্ট</span><em>২০১৬</em></li>
+      <li><span>বহ্নি বিসর্জন দ্বীপ</span><em>২০১৭</em></li>
+      <li><span>ম্যাকবেথ</span><em>২০১৮</em></li></ul></article>
+    <article class="thc t3 rv" style="transition-delay:.2s"><h3>নির্দেশিত নাটক</h3><ul>
+      <li><span>নীল দংশন</span><em>২০১৮</em></li>
+      <li><span>আনন্দ</span><em>২০২৩</em></li>
+      <li><span>পুতুলের বিয়ে</span><em>২০২৪</em></li>
+      <li><span>আনারসের ঢাকা সফর</span><em>২০২৫</em></li>
+      <li><span>মহাপতঙ্গ</span><em>আপকামিং</em></li></ul></article>
+    <article class="thc t4 rv" style="transition-delay:.3s"><h3>সহকারী নির্দেশনা</h3><ul>
+      <li><span>অ্যান এনিমি অব দ্য পিপল</span><em>২০২১</em></li>
+      <li><span>ডাকঘর</span><em>২০২২</em></li>
+      <li><span>বিস্মৃত স্মৃতি</span><em>২০২৫</em></li>
+      <li><span>৪০৪: নাম খুঁজে পাওয়া যায়নি</span><em>২০২৫</em></li></ul></article>
+  </div>
+</section>
+
 <section id="channels">
-  <div class="sh rv"><span class="no">০২</span><h2>আমার চ্যানেল</h2><span class="ln"></span></div>
+  <div class="sh rv"><span class="no">০৩</span><h2>আমার চ্যানেল</h2><span class="ln"></span></div>
   <div class="chs">
     <article class="ch rv"><span class="k">Channel</span><h3>ABD News</h3>
       <p>সংবাদ, তদন্ত আর ব্যাখ্যামূলক গল্পের চ্যানেল।</p>
@@ -178,7 +223,7 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
 </section>
 
 <section id="principles">
-  <div class="sh rv"><span class="no">০৩</span><h2>আমার নীতি</h2><span class="ln"></span></div>
+  <div class="sh rv"><span class="no">০৪</span><h2>আমার নীতি</h2><span class="ln"></span></div>
   <ul class="pr">
     <li class="rv"><i>I</i><span><b>যাচাই আগে।</b> তথ্যের সূত্র না দেখে কিছু বলি না।</span></li>
     <li class="rv"><i>II</i><span><b>অভিযোগ আর প্রমাণ এক নয়।</b> অভিযুক্তকে অপরাধী বলি না।</span></li>
@@ -208,7 +253,7 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
    youtube  : আপনার ইউটিউব চ্যানেলের পুরো লিংক
    facebook : ফেসবুক পেজের পুরো লিংক
    abd, cric: দুই চ্যানেলের পুরো লিংক                                  */
-var LINKS={email:"mzaman.riponn"+"@"+"gmail.com",youtube:"https://www.youtube.com/@Abdnewsbd",facebook:"https://www.facebook.com/ripon.mzaman",abd:"https://www.youtube.com/@Abdnewsbd",cric:"https://www.youtube.com/@RipOnCric08"};
+var LINKS={email:"mzaman.riponn"+"@"+"gmail.com",youtube:"https://www.youtube.com/@RipOnCric08",facebook:"https://www.facebook.com/ripon.mzaman",abd:"https://www.youtube.com/@Abdnewsbd",cric:"https://www.youtube.com/@RipOnCric08"};
 /* ================================================================ */
 (function(){
   var any=false;
