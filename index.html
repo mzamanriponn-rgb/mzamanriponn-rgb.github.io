@@ -407,19 +407,33 @@ var LINKS={whatsapp:"https://wa.me/8801854601801",email:"mzaman.riponn"+"@"+"gma
   o.addEventListener("click",op);x.addEventListener("click",cl);
   m.addEventListener("click",function(e){if(e.target===m)cl()});
   document.addEventListener("keydown",function(e){if(e.key==="Escape")cl()});})();
-/* ===== গ্যালারি: নিজের ছবি যুক্ত করতে নিচের তালিকায় এক লাইন করে লিখুন =====
-   ছবির ফাইল index.html-এর পাশের images ফোল্ডারে রাখুন (ফাইলের নাম ইংরেজিতে, যেমন 1.jpg)।
-   লাইনের ধরন:  {src:"images/1.jpg", cap:"ছবির নিচের লেখা (না চাইলে খালি রাখুন)"},   */
+/* ===== গ্যালারি =====
+   সবচেয়ে সহজ: GitHub-এ রিপোজিটরির images ফোল্ডারে ছবি (jpg, png, webp) আপলোড করুন। সাইট নিজে সেগুলো দেখাবে।
+   ছবির নাম ইংরেজিতে, ফাঁকা ছাড়া রাখুন। নামের বর্ণানুক্রমে সাজানো হয় (যেমন 01.jpg, 02.jpg)।
+   চাইলে নিচের GALLERY তালিকায় হাতে লিখেও ছবি/ক্যাপশন দিতে পারেন:  {src:"images/1.jpg", cap:"ক্যাপশন"},  */
 var GALLERY=[
   /* {src:"images/1.jpg", cap:"মঞ্চে"}, */
 ];
+var GH={owner:"mzamanriponn-rgb",repo:"mzamanriponn-rgb.github.io",branch:"main",dir:"images"};
 (function(){var g=document.getElementById("gal"),n=document.getElementById("galnote"),lb=document.getElementById("lb"),li=document.getElementById("lbImg");
-  if(!GALLERY.length){g.style.display="none";return}
-  n.style.display="none";
-  GALLERY.forEach(function(it){var b=document.createElement("button");b.type="button";b.className="gi";
-    var im=document.createElement("img");im.loading="lazy";im.alt=it.cap||"";im.src=it.src;b.appendChild(im);
-    if(it.cap){var sp=document.createElement("span");sp.textContent=it.cap;b.appendChild(sp)}
-    b.addEventListener("click",function(){li.src=it.src;lb.classList.add("on")});g.appendChild(b)});})();
+  var h=location.hostname;if(/\.github\.io$/.test(h)){GH.owner=h.split(".")[0];GH.repo=h}
+  function show(list){if(!list.length)return;n.style.display="none";g.style.display="";g.innerHTML="";
+    list.forEach(function(it){var b=document.createElement("button");b.type="button";b.className="gi";
+      var im=document.createElement("img");im.loading="lazy";im.alt=it.cap||"";im.src=it.src;b.appendChild(im);
+      if(it.cap){var sp=document.createElement("span");sp.textContent=it.cap;b.appendChild(sp)}
+      b.addEventListener("click",function(){li.src=it.src;lb.classList.add("on")});g.appendChild(b)})}
+  g.style.display="none";
+  show(GALLERY);
+  var key="gal:"+GH.repo,c=null;
+  try{c=JSON.parse(sessionStorage.getItem(key)||"null")}catch(e){}
+  if(c&&Date.now()-c.t<600000){show(GALLERY.concat(c.l));return}
+  fetch("https://api.github.com/repos/"+GH.owner+"/"+GH.repo+"/contents/"+GH.dir+"?ref="+GH.branch)
+    .then(function(r){if(!r.ok)throw 0;return r.json()})
+    .then(function(a){var l=a.filter(function(f){return f.type==="file"&&/\.(jpe?g|png|webp|gif|avif)$/i.test(f.name)})
+        .sort(function(x,y){return x.name<y.name?-1:1}).map(function(f){return{src:GH.dir+"/"+encodeURIComponent(f.name),cap:""}});
+      try{sessionStorage.setItem(key,JSON.stringify({t:Date.now(),l:l}))}catch(e){}
+      show(GALLERY.concat(l))}).catch(function(){});
+})();
 </script>
 </body>
 </html>
