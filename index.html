@@ -177,12 +177,10 @@ section{padding:clamp(70px,11vw,150px) clamp(20px,6vw,90px);position:relative}
 .galnote{color:var(--mute);font-size:17px;border:1px dashed var(--line);padding:clamp(26px,4vw,48px);text-align:center}
 
 /* content */
-.wv{margin-top:clamp(56px,7vw,96px);scroll-margin-top:90px}
-#cricket{scroll-margin-top:90px}
-.wvh{margin-bottom:28px;padding-left:18px;border-left:2px solid var(--amber)}
-.wvh .k{display:block;color:var(--amber);font-size:14px;letter-spacing:.04em;margin-bottom:6px}
-.wvh h3{font-size:clamp(28px,3.4vw,42px);font-weight:800}
-.wl{display:inline-block;margin-top:14px;color:var(--amber);font-size:15px;text-decoration:none;border-bottom:1px solid rgba(227,166,91,.4)}
+.wl{display:inline-block;margin-top:14px;color:var(--amber);font:inherit;font-size:15px;text-align:left;background:none;border:0;border-bottom:1px solid rgba(227,166,91,.4);padding:0 0 2px;cursor:pointer}
+.scene.s2,.scene.s3{cursor:pointer}
+.abp.wide{max-width:1180px}
+.abp .ser{margin-bottom:clamp(34px,4vw,52px)}
 .wl:hover{border-color:var(--amber)}
 .ser{margin-bottom:clamp(40px,5vw,64px)}
 .ser:last-child{margin-bottom:0}
@@ -281,37 +279,10 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
       <p>বাংলাদেশ শিশু একাডেমিতে নাট্যকলা প্রশিক্ষক হিসেবে আছি। শিশুদের নাটক আর মঞ্চের সঙ্গে পরিচয় করানো আমার কাজ।</p></article>
     <article class="scene s2 rv" style="transition-delay:.12s"><span class="n">২</span>
       <h3>ব্যাখ্যামূলক ভিডিও</h3>
-      <p>জটিল খবর, প্রযুক্তি আর বিজ্ঞানের বিষয় সহজ ভাষায়, ছবি আর অ্যানিমেশনসহ।</p><a class="wl" href="#content">কন্টেন্ট দেখুন ↓</a></article>
+      <p>জটিল খবর, প্রযুক্তি আর বিজ্ঞানের বিষয় সহজ ভাষায়, ছবি আর অ্যানিমেশনসহ।</p><button class="wl" type="button" data-open="m-explain">ভিডিও দেখুন →</button></article>
     <article class="scene s3 rv" style="transition-delay:.24s"><span class="n">৩</span>
       <h3>ক্রিকেট বিশ্লেষণ</h3>
-      <p>রেকর্ড, পরিসংখ্যান আর ম্যাচের পেছনের গল্প। প্রতিটি সংখ্যা যাচাই করে বলা।</p><a class="wl" href="#cricket">ভিডিও দেখুন ↓</a></article>
-  </div>
-  <div class="wv" id="content">
-    <div class="wvh rv"><span class="k">ব্যাখ্যামূলক ভিডিও</span><h3>আমার কন্টেন্ট</h3></div>
-  <div class="ser">
-    <div class="sbar rv"><div><h3>রূপপুর ফাইলস</h3><p class="sub">তিন পর্বের সিরিজ</p></div><div class="ctl"><button type="button" class="pv" aria-label="আগের পর্ব">‹</button><button type="button" class="nx">আরও দেখুন ›</button></div></div>
-    <div class="cg">
-      <div class="cc"><div class="vid vc" data-v="gaFyOnxOhTo"><span class="pt">পর্ব ১</span><img alt="" src="https://i.ytimg.com/vi/gaFyOnxOhTo/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ১ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=gaFyOnxOhTo" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
-      <div class="cc"><div class="vid vc" data-v="q0rEJtQdeZA"><span class="pt">পর্ব ২</span><img alt="" src="https://i.ytimg.com/vi/q0rEJtQdeZA/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ২ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=q0rEJtQdeZA" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
-      <div class="cc"><div class="vid vc" data-v="i1_k6gcvK9U"><span class="pt">পর্ব ৩</span><img alt="" src="https://i.ytimg.com/vi/i1_k6gcvK9U/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ৩ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=i1_k6gcvK9U" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
-    </div>
-  </div>
-  <div class="ser">
-    <div class="sbar rv"><div><h3>ডুমসডে ফাইল</h3><p class="sub">চার পর্বের সিরিজ</p></div><div class="ctl"><button type="button" class="pv" aria-label="আগের পর্ব">‹</button><button type="button" class="nx">আরও দেখুন ›</button></div></div>
-    <div class="cg">
-      <div class="cc"><div class="vid vc" data-v="Pg2IaK8kyOk"><span class="pt">পর্ব ১</span><img alt="" src="https://i.ytimg.com/vi/Pg2IaK8kyOk/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ১ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=Pg2IaK8kyOk" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
-      <div class="cc"><div class="vid vc" data-v="bDkyna4j1rY"><span class="pt">পর্ব ২</span><img alt="" src="https://i.ytimg.com/vi/bDkyna4j1rY/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ২ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=bDkyna4j1rY" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
-      <div class="cc"><div class="vid vc" data-v="8EMEizpeYJM"><span class="pt">পর্ব ৩</span><img alt="" src="https://i.ytimg.com/vi/8EMEizpeYJM/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ৩ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=8EMEizpeYJM" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
-      <div class="cc"><div class="vid vc" data-v="ihpXX11Wkdk"><span class="pt">পর্ব ৪</span><img alt="" src="https://i.ytimg.com/vi/ihpXX11Wkdk/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ৪ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=ihpXX11Wkdk" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
-    </div>
-  </div>
-  <div class="ser" id="cricket">
-    <div class="sbar"><div><h3>ক্রিকেট বিশ্লেষণ</h3><p class="sub">দুটি ভিডিও</p></div><div class="ctl"><button type="button" class="pv" aria-label="আগের ভিডিও">‹</button><button type="button" class="nx">আরও দেখুন ›</button></div></div>
-    <div class="cg">
-      <div class="cc"><div class="vid vc" data-v="XPDU509nO3M"><span class="pt">ভিডিও ১</span><img alt="" src="https://i.ytimg.com/vi/XPDU509nO3M/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="ভিডিও ১ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=XPDU509nO3M" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
-      <div class="cc"><div class="vid vc" data-v="h5qCfXqfhF4" data-s="16"><span class="pt">ভিডিও ২</span><img alt="" src="https://i.ytimg.com/vi/h5qCfXqfhF4/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="ভিডিও ২ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=h5qCfXqfhF4&amp;t=16s" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
-    </div>
-  </div>
+      <p>রেকর্ড, পরিসংখ্যান আর ম্যাচের পেছনের গল্প। প্রতিটি সংখ্যা যাচাই করে বলা।</p><button class="wl" type="button" data-open="m-cricket">ভিডিও দেখুন →</button></article>
   </div>
 </section>
 
@@ -418,6 +389,34 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
 <p>আমার বিশ্বাস, সৃজনশীলতা কেবল একটি পেশাগত দক্ষতা নয়; এটি পৃথিবীকে দেখার, বোঝার এবং নতুনভাবে উপস্থাপনের একটি দৃষ্টিভঙ্গি।</p>
 </div></div>
 <div class="lb" id="lb"><img alt="" id="lbImg"></div>
+<div class="ab" id="m-explain" role="dialog" aria-modal="true" aria-label="ব্যাখ্যামূলক ভিডিও"><div class="abp wide"><button class="abx" type="button" data-close aria-label="বন্ধ করুন">×</button><h2>ব্যাখ্যামূলক ভিডিও</h2>
+  <div class="ser">
+    <div class="sbar rv"><div><h3>রূপপুর ফাইলস</h3><p class="sub">তিন পর্বের সিরিজ</p></div><div class="ctl"><button type="button" class="pv" aria-label="আগের পর্ব">‹</button><button type="button" class="nx">আরও দেখুন ›</button></div></div>
+    <div class="cg">
+      <div class="cc"><div class="vid vc" data-v="gaFyOnxOhTo"><span class="pt">পর্ব ১</span><img alt="" src="https://i.ytimg.com/vi/gaFyOnxOhTo/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ১ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=gaFyOnxOhTo" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
+      <div class="cc"><div class="vid vc" data-v="q0rEJtQdeZA"><span class="pt">পর্ব ২</span><img alt="" src="https://i.ytimg.com/vi/q0rEJtQdeZA/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ২ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=q0rEJtQdeZA" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
+      <div class="cc"><div class="vid vc" data-v="i1_k6gcvK9U"><span class="pt">পর্ব ৩</span><img alt="" src="https://i.ytimg.com/vi/i1_k6gcvK9U/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ৩ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=i1_k6gcvK9U" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
+    </div>
+  </div>
+  <div class="ser">
+    <div class="sbar rv"><div><h3>ডুমসডে ফাইল</h3><p class="sub">চার পর্বের সিরিজ</p></div><div class="ctl"><button type="button" class="pv" aria-label="আগের পর্ব">‹</button><button type="button" class="nx">আরও দেখুন ›</button></div></div>
+    <div class="cg">
+      <div class="cc"><div class="vid vc" data-v="Pg2IaK8kyOk"><span class="pt">পর্ব ১</span><img alt="" src="https://i.ytimg.com/vi/Pg2IaK8kyOk/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ১ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=Pg2IaK8kyOk" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
+      <div class="cc"><div class="vid vc" data-v="bDkyna4j1rY"><span class="pt">পর্ব ২</span><img alt="" src="https://i.ytimg.com/vi/bDkyna4j1rY/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ২ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=bDkyna4j1rY" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
+      <div class="cc"><div class="vid vc" data-v="8EMEizpeYJM"><span class="pt">পর্ব ৩</span><img alt="" src="https://i.ytimg.com/vi/8EMEizpeYJM/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ৩ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=8EMEizpeYJM" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
+      <div class="cc"><div class="vid vc" data-v="ihpXX11Wkdk"><span class="pt">পর্ব ৪</span><img alt="" src="https://i.ytimg.com/vi/ihpXX11Wkdk/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ৪ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=ihpXX11Wkdk" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
+    </div>
+  </div>
+</div></div>
+<div class="ab" id="m-cricket" role="dialog" aria-modal="true" aria-label="ক্রিকেট বিশ্লেষণ"><div class="abp wide"><button class="abx" type="button" data-close aria-label="বন্ধ করুন">×</button><h2>ক্রিকেট বিশ্লেষণ</h2>
+  <div class="ser">
+    <div class="sbar"><div><p class="sub">দুটি ভিডিও</p></div><div class="ctl"><button type="button" class="pv" aria-label="আগের ভিডিও">‹</button><button type="button" class="nx">আরও দেখুন ›</button></div></div>
+    <div class="cg">
+      <div class="cc"><div class="vid vc" data-v="XPDU509nO3M"><span class="pt">ভিডিও ১</span><img alt="" src="https://i.ytimg.com/vi/XPDU509nO3M/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="ভিডিও ১ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=XPDU509nO3M" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
+      <div class="cc"><div class="vid vc" data-v="h5qCfXqfhF4" data-s="16"><span class="pt">ভিডিও ২</span><img alt="" src="https://i.ytimg.com/vi/h5qCfXqfhF4/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="ভিডিও ২ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=h5qCfXqfhF4&amp;t=16s" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
+    </div>
+  </div>
+</div></div>
 <script>
 /* ====== এখানে নিজের লিংক বসান (ফাঁকা থাকলে বোতামটা দেখাবে না) ======
    email    : আপনার ইমেইল, যেমন "name@gmail.com"
@@ -489,11 +488,23 @@ var GH={owner:"mzamanriponn-rgb",repo:"mzamanriponn-rgb.github.io",branch:"main"
       try{sessionStorage.setItem(key,JSON.stringify({t:Date.now(),l:l}))}catch(e){}
       show(GALLERY.concat(l))}).catch(function(){});
 })();
-(function(){document.querySelectorAll(".vc").forEach(function(v){var p=v.querySelector(".play");
-  p.addEventListener("click",function(){var f=document.createElement("iframe");
+(function(){var vs=[].slice.call(document.querySelectorAll(".vc")),orig=vs.map(function(v){return v.innerHTML});
+  vs.forEach(function(v){v.addEventListener("click",function(e){if(v.querySelector("iframe")||!e.target.closest(".play"))return;
+    var t=v.querySelector(".pt").textContent,f=document.createElement("iframe");
     f.src="https://www.youtube-nocookie.com/embed/"+v.dataset.v+"?autoplay=1&rel=0"+(v.dataset.s?"&start="+v.dataset.s:"");
-    f.title=v.querySelector(".pt").textContent;f.allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;
-    v.innerHTML="";v.appendChild(f)})})})();
+    f.title=t;f.allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;
+    v.innerHTML="";v.appendChild(f)})});
+  function reset(m){vs.forEach(function(v,i){if(m.contains(v)&&v.querySelector("iframe"))v.innerHTML=orig[i]})}
+  var cur=null;
+  function open(id){cur=document.getElementById(id);cur.classList.add("on");document.body.style.overflow="hidden";cur.querySelector(".abp").scrollTop=0;
+    window.dispatchEvent(new Event("resize"));setTimeout(function(){window.dispatchEvent(new Event("resize"))},60)}
+  function close(){if(!cur)return;cur.classList.remove("on");reset(cur);document.body.style.overflow="";cur=null}
+  document.querySelectorAll("[data-open]").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();open(b.dataset.open)})});
+  [["s2","m-explain"],["s3","m-cricket"]].forEach(function(p){var a=document.querySelector(".scene."+p[0]);a.addEventListener("click",function(){open(p[1])})});
+  document.querySelectorAll("[data-close]").forEach(function(b){b.addEventListener("click",close)});
+  ["m-explain","m-cricket"].forEach(function(id){var m=document.getElementById(id);m.addEventListener("click",function(e){if(e.target===m)close()})});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});
+})();
 (function(){document.querySelectorAll(".ser").forEach(function(sr){var g=sr.querySelector(".cg"),pv=sr.querySelector(".pv"),nx=sr.querySelector(".nx"),ct=sr.querySelector(".ctl");if(!g)return;
   function up(){var m=g.scrollWidth-g.clientWidth;ct.style.display=m<4?"none":"";pv.disabled=g.scrollLeft<4;nx.disabled=g.scrollLeft>m-4}
   function go(d){g.scrollBy({left:d*(g.clientWidth+18),behavior:"smooth"})}
