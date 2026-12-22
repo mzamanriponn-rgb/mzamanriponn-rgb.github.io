@@ -140,6 +140,33 @@ section{padding:clamp(70px,11vw,150px) clamp(20px,6vw,90px);position:relative}
 .film .tx p{color:var(--mute);font-size:17.5px;line-height:1.8;margin-bottom:14px}
 @media (max-width:860px){.film{grid-template-columns:1fr}}
 
+/* about */
+.abt{position:absolute;left:50%;bottom:112px;transform:translateX(-50%);background:rgba(8,9,11,.55);border:1px solid rgba(227,166,91,.5);color:var(--amber);font:inherit;font-size:14.5px;padding:7px 20px;cursor:pointer;transition:.3s;backdrop-filter:blur(4px)}
+.abt:hover{background:var(--amber);color:#111}
+@media (max-width:900px){.abt{position:static;left:auto;bottom:auto;transform:none;align-self:flex-start;margin-top:22px}}
+.ab{position:fixed;inset:0;z-index:110;background:rgba(0,0,0,.86);display:none;align-items:center;justify-content:center;padding:18px;overflow:hidden}
+.ab.on{display:flex}
+.abp{position:relative;max-width:780px;width:100%;max-height:88vh;overflow-y:auto;background:var(--bg2);border:1px solid var(--line);border-top:3px solid var(--amber);padding:clamp(26px,4vw,48px);box-shadow:0 0 90px rgba(0,0,0,.7)}
+.abp h2{font-size:clamp(26px,3.4vw,38px);font-weight:800;margin-bottom:20px}
+.abp p{font-size:18px;line-height:1.95;color:#d5d4ce;margin-bottom:16px}
+.abx{position:sticky;top:0;float:right;margin:-14px -16px 0 0;width:40px;height:40px;background:transparent;border:1px solid var(--line);color:var(--text);font-size:22px;cursor:pointer;line-height:1}
+.abx:hover{border-color:var(--amber);color:var(--amber)}
+.prend{max-width:1000px;margin-top:38px;padding:6px 0 6px 24px;border-left:3px solid var(--amber)}
+.prend p{font-size:18.5px;line-height:1.95;color:#d5d4ce;margin-bottom:16px}
+.prend p:last-child{color:var(--text);font-weight:600;margin-bottom:0}
+
+/* vision */
+.vz-lead{max-width:1000px;border-left:3px solid var(--amber);padding:4px 0 4px clamp(18px,2.4vw,32px);font-size:clamp(21px,2.5vw,31px);line-height:1.75;font-weight:600;color:var(--text)}
+.vz-cap{margin:clamp(34px,4vw,54px) 0 16px;font-size:17px;color:var(--teal);letter-spacing:.02em}
+.vz{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
+.vzc{background:var(--bg2);padding:clamp(24px,3vw,38px);position:relative;overflow:hidden;font-size:clamp(19px,1.8vw,23px);line-height:1.7}
+.vzc::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 55% at 85% 0%,var(--g),transparent 70%);opacity:.75;pointer-events:none}
+.vzc>*{position:relative}
+.vzc small{display:block;color:var(--mute);font-size:14px;margin-bottom:12px}
+.vzc b{color:var(--amber);font-weight:800}
+.v1{--g:rgba(201,85,61,.26)}.v2{--g:rgba(47,138,148,.28)}.v3{--g:rgba(227,166,91,.26)}
+.vz-end{margin-top:clamp(30px,4vw,48px);font-size:clamp(22px,2.8vw,34px);font-weight:800;line-height:1.5}
+
 /* channels */
 .chs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
 .ch{border:1px solid var(--line);padding:clamp(26px,3vw,42px);background:linear-gradient(160deg,var(--bg2),#090a0d);position:relative;transition:.3s}
@@ -176,7 +203,7 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
 
 <nav>
   <a class="logo" href="#top">MoniruZZaman Ripon</a>
-  <ul><li><a href="#notice">নোটিশ</a></li><li><a href="#work">কাজ</a></li><li><a href="#theatre">নাট্য</a></li><li><a href="#film">শর্টফিল্ম</a></li><li><a href="#channels">চ্যানেল</a></li><li><a href="#principles">নীতি</a></li><li><a href="#contact">যোগাযোগ</a></li></ul>
+  <ul><li><a href="#notice">নোটিশ</a></li><li><a href="#work">কাজ</a></li><li><a href="#theatre">নাট্য</a></li><li><a href="#film">শর্টফিল্ম</a></li><li><a href="#channels">চ্যানেল</a></li><li><a href="#vision">ভিশন</a></li><li><a href="#contact">যোগাযোগ</a></li></ul>
 </nav>
 
 <header class="hero" id="top">
@@ -192,6 +219,7 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
       <a class="btn" href="#contact">যোগাযোগ</a>
     </div>
   </div>
+  <button class="abt" id="abtBtn" type="button">আমার সম্পর্কে</button>
   <div class="scroll">Scroll</div>
 </header>
 
@@ -281,14 +309,16 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
   </div>
 </section>
 
-<section id="principles">
-  <div class="sh rv"><span class="no">০৫</span><h2>আমার নীতি</h2><span class="ln"></span></div>
-  <ul class="pr">
-    <li class="rv"><i>I</i><span><b>শিশু-কিশোরদের নিয়ে</b> শিশু হয়ে গিয়ে থিয়েটার চর্চা করি।</span></li>
-    <li class="rv"><i>II</i><span><b>শিশু-কিশোরদের সাথে কাজ করতেই</b> নির্মল আনন্দ পাই।</span></li>
-    <li class="rv"><i>III</i><span><b>স্পোর্টস, ইনফরমেটিভ কন্টেন্টে</b> আগ্রহ।</span></li>
-    <li class="rv"><i>IV</i><span><b>কন্টেন্টে যাচাই আগে।</b> তথ্যের সূত্র না দেখে কিছু বলি না।</span></li>
-  </ul>
+<section id="vision">
+  <div class="sh rv"><span class="no">০৫</span><h2>ভিশন</h2><span class="ln"></span></div>
+  <p class="vz-lead rv">শিল্প, শিক্ষা ও গণমাধ্যমের অভিজ্ঞতাকে কাজে লাগিয়ে এমন কিছু উদ্যোগ ও কাজের সঙ্গে যুক্ত থাকতে চাই, যা মানুষের চিন্তা, সৃজনশীলতা ও সাংস্কৃতিক বিকাশে ইতিবাচক ভূমিকা রাখবে।</p>
+  <p class="vz-cap rv">আমি বিশ্বাস করি,</p>
+  <div class="vz">
+    <div class="vzc v1 rv"><small>গল্প</small>প্রতিটি গল্পের একটি <b>শক্তি</b> আছে,</div>
+    <div class="vzc v2 rv" style="transition-delay:.1s"><small>শিল্পমাধ্যম</small>প্রতিটি শিল্পমাধ্যমের একটি <b>দায়িত্ব</b> আছে</div>
+    <div class="vzc v3 rv" style="transition-delay:.2s"><small>সৃজনশীল উদ্যোগ</small>এবং প্রতিটি সৃজনশীল উদ্যোগের মধ্যেই পরিবর্তনের <b>সম্ভাবনা</b> রয়েছে।</div>
+  </div>
+  <p class="vz-end rv">সেই বিশ্বাস নিয়েই আমার পথচলা।</p>
 </section>
 
 <section class="contact" id="contact">
@@ -307,6 +337,17 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
 
 <footer><span>© <span id="yr">2026</span> MoniruZZaman Ripon</span><span>সর্বস্বত্ব সংরক্ষিত</span></footer>
 
+<div class="ab" id="ab" role="dialog" aria-modal="true" aria-label="আমার সম্পর্কে"><div class="abp"><button class="abx" id="abx" type="button" aria-label="বন্ধ করুন">×</button><h2>আমার সম্পর্কে</h2>
+<p>আমি মো. মনিরুজ্জামান। একজন সৃজনশীল লেখক, থিয়েটারকর্মী, নাট্যশিক্ষক, সাংবাদিক ও ক্রীড়া বিশ্লেষক। শিল্প, সংস্কৃতি, গণমাধ্যম এবং সৃজনশীল যোগাযোগের বিভিন্ন ক্ষেত্রে কাজের মধ্য দিয়ে নিজেকে প্রতিনিয়ত সমৃদ্ধ করার চেষ্টা করছি।</p>
+<p>আমার শিক্ষাজীবন ও শিল্পচর্চার গুরুত্বপূর্ণ অধ্যায়জুড়ে রয়েছে ঢাকা বিশ্ববিদ্যালয়ের থিয়েটার অ্যান্ড পারফরম্যান্স স্টাডিজ বিভাগ। ২০১৪ সালে থিয়েটারচর্চার সঙ্গে যুক্ত হওয়ার পর থেকে অভিনয়, নির্দেশনা, নাট্যশিক্ষা, গবেষণা ও সৃজনশীল লেখালেখি আমার আগ্রহ ও পেশাগত যাত্রার অবিচ্ছেদ্য অংশ হয়ে উঠেছে।</p>
+<p>বর্তমানে বাংলাদেশ শিশু একাডেমিতে নাট্যকলা প্রশিক্ষক হিসেবে দায়িত্ব পালন করছি। শিশু-কিশোরদের নাট্যশিক্ষা, সৃজনশীলতা বিকাশ এবং মঞ্চনাটকের সঙ্গে পরিচিত করে তোলার কাজে যুক্ত রয়েছি। শিশুদের নিয়ে নাট্যনির্দেশনা, নিয়মিত নাট্যচর্চা এবং বিভিন্ন সাংস্কৃতিক আয়োজনের প্রস্তুতি ও বাস্তবায়নে কাজ করার অভিজ্ঞতা রয়েছে।</p>
+<p>অন্যদিকে, ২০১৬ সাল থেকে ক্রীড়াভিত্তিক গণমাধ্যম SportsZone24-এর সঙ্গে যুক্ত রয়েছি। বর্তমানে প্রতিষ্ঠানটির নির্বাহী সম্পাদক হিসেবে ক্রীড়া সংবাদ, ম্যাচ বিশ্লেষণ, ডিজিটাল কনটেন্ট পরিকল্পনা, ভিডিও প্রযোজনা এবং সামাজিক যোগাযোগমাধ্যম ব্যবস্থাপনার দায়িত্ব পালন করছি। দেশীয় ও আন্তর্জাতিক ক্রিকেট-ফুটবল নিয়ে বিশ্লেষণধর্মী কনটেন্ট তৈরির পাশাপাশি একটি ডিজিটাল মিডিয়া টিমের কার্যক্রম সমন্বয় করছি।</p>
+<p>থিয়েটার আমার কাছে কেবল মঞ্চে অভিনয় কিংবা বিনোদনের মাধ্যম নয়; এটি মানুষ, সমাজ ও জীবনের গল্প বলার একটি শক্তিশালী শিল্পমাধ্যম।</p>
+<p>নাট্যনির্দেশক, সহকারী নির্দেশক ও অভিনেতা হিসেবে বিভিন্ন মঞ্চনাটক, পথনাটক এবং পাঠনাটকে কাজ করেছি। নির্দেশিত প্রযোজনার মধ্যে রয়েছে 'নীল দংশন', 'আনন্দ', 'পুতুলের বিয়ে' এবং 'আনারসের ঢাকা সফর'। শিশু-কিশোরদের থিয়েটারচর্চা ও নান্দনিক বিকাশের ক্ষেত্রেও বিশেষ আগ্রহ নিয়ে কাজ করছি।</p>
+<p>শিশুদের সৃজনশীলতা, কল্পনাশক্তি, আত্মবিশ্বাস এবং সামাজিক সচেতনতা বিকাশে থিয়েটারের ভূমিকা আমাকে বিশেষভাবে অনুপ্রাণিত করে। ইন্টারঅ্যাকটিভ থিয়েটার, থিয়েটার ফর ডেভেলপমেন্ট এবং জনসচেতনতামূলক নাট্যচর্চাও আমার আগ্রহের ক্ষেত্র।</p>
+<p>সৃজনশীল লেখালেখি, নাট্যশিক্ষা, গণমাধ্যম এবং ক্রীড়া বিশ্লেষণ আমার কাজের গুরুত্বপূর্ণ ক্ষেত্র। নাট্যশিক্ষা ও বাংলাদেশের মঞ্চনাটকে শিশুতোষ নাটকের চর্চা নিয়ে লেখালেখি ও গবেষণায় আগ্রহী। একই সঙ্গে ক্রীড়াঙ্গনের ঘটনা, পরিসংখ্যান, ইতিহাস ও সমসাময়িক প্রবণতা বিশ্লেষণ করে তথ্যনির্ভর গল্প বলার চেষ্টা করি।</p>
+<p>আমার বিশ্বাস, সৃজনশীলতা কেবল একটি পেশাগত দক্ষতা নয়; এটি পৃথিবীকে দেখার, বোঝার এবং নতুনভাবে উপস্থাপনের একটি দৃষ্টিভঙ্গি।</p>
+</div></div>
 <div class="lb" id="lb"><img alt="" id="lbImg"></div>
 <script>
 /* ====== এখানে নিজের লিংক বসান (ফাঁকা থাকলে বোতামটা দেখাবে না) ======
@@ -345,6 +386,12 @@ var LINKS={whatsapp:"https://wa.me/8801854601801",email:"mzaman.riponn"+"@"+"gma
     f.src="https://www.youtube-nocookie.com/embed/6llGRhyyHds?autoplay=1&rel=0";
     f.title="হলুদ খামে বুড়িগঙ্গা";f.allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;
     v.innerHTML="";v.appendChild(f)});})();
+(function(){var o=document.getElementById("abtBtn"),m=document.getElementById("ab"),x=document.getElementById("abx");
+  function op(){m.classList.add("on");document.body.style.overflow="hidden";m.querySelector(".abp").scrollTop=0}
+  function cl(){m.classList.remove("on");document.body.style.overflow=""}
+  o.addEventListener("click",op);x.addEventListener("click",cl);
+  m.addEventListener("click",function(e){if(e.target===m)cl()});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")cl()});})();
 </script>
 </body>
 </html>
