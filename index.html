@@ -178,6 +178,7 @@ section{padding:clamp(70px,11vw,150px) clamp(20px,6vw,90px);position:relative}
 
 /* content */
 .wv{margin-top:clamp(56px,7vw,96px);scroll-margin-top:90px}
+#cricket{scroll-margin-top:90px}
 .wvh{margin-bottom:28px;padding-left:18px;border-left:2px solid var(--amber)}
 .wvh .k{display:block;color:var(--amber);font-size:14px;letter-spacing:.04em;margin-bottom:6px}
 .wvh h3{font-size:clamp(28px,3.4vw,42px);font-weight:800}
@@ -283,7 +284,7 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
       <p>জটিল খবর, প্রযুক্তি আর বিজ্ঞানের বিষয় সহজ ভাষায়, ছবি আর অ্যানিমেশনসহ।</p><a class="wl" href="#content">কন্টেন্ট দেখুন ↓</a></article>
     <article class="scene s3 rv" style="transition-delay:.24s"><span class="n">৩</span>
       <h3>ক্রিকেট বিশ্লেষণ</h3>
-      <p>রেকর্ড, পরিসংখ্যান আর ম্যাচের পেছনের গল্প। প্রতিটি সংখ্যা যাচাই করে বলা।</p></article>
+      <p>রেকর্ড, পরিসংখ্যান আর ম্যাচের পেছনের গল্প। প্রতিটি সংখ্যা যাচাই করে বলা।</p><a class="wl" href="#cricket">ভিডিও দেখুন ↓</a></article>
   </div>
   <div class="wv" id="content">
     <div class="wvh rv"><span class="k">ব্যাখ্যামূলক ভিডিও</span><h3>আমার কন্টেন্ট</h3></div>
@@ -302,6 +303,13 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
       <div class="cc"><div class="vid vc" data-v="bDkyna4j1rY"><span class="pt">পর্ব ২</span><img alt="" src="https://i.ytimg.com/vi/bDkyna4j1rY/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ২ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=bDkyna4j1rY" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
       <div class="cc"><div class="vid vc" data-v="8EMEizpeYJM"><span class="pt">পর্ব ৩</span><img alt="" src="https://i.ytimg.com/vi/8EMEizpeYJM/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ৩ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=8EMEizpeYJM" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
       <div class="cc"><div class="vid vc" data-v="ihpXX11Wkdk"><span class="pt">পর্ব ৪</span><img alt="" src="https://i.ytimg.com/vi/ihpXX11Wkdk/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ৪ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=ihpXX11Wkdk" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
+    </div>
+  </div>
+  <div class="ser" id="cricket">
+    <div class="sbar"><div><h3>ক্রিকেট বিশ্লেষণ</h3><p class="sub">দুটি ভিডিও</p></div><div class="ctl"><button type="button" class="pv" aria-label="আগের ভিডিও">‹</button><button type="button" class="nx">আরও দেখুন ›</button></div></div>
+    <div class="cg">
+      <div class="cc"><div class="vid vc" data-v="XPDU509nO3M"><span class="pt">ভিডিও ১</span><img alt="" src="https://i.ytimg.com/vi/XPDU509nO3M/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="ভিডিও ১ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=XPDU509nO3M" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
+      <div class="cc"><div class="vid vc" data-v="h5qCfXqfhF4" data-s="16"><span class="pt">ভিডিও ২</span><img alt="" src="https://i.ytimg.com/vi/h5qCfXqfhF4/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="ভিডিও ২ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=h5qCfXqfhF4&amp;t=16s" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
     </div>
   </div>
   </div>
@@ -483,7 +491,7 @@ var GH={owner:"mzamanriponn-rgb",repo:"mzamanriponn-rgb.github.io",branch:"main"
 })();
 (function(){document.querySelectorAll(".vc").forEach(function(v){var p=v.querySelector(".play");
   p.addEventListener("click",function(){var f=document.createElement("iframe");
-    f.src="https://www.youtube-nocookie.com/embed/"+v.dataset.v+"?autoplay=1&rel=0";
+    f.src="https://www.youtube-nocookie.com/embed/"+v.dataset.v+"?autoplay=1&rel=0"+(v.dataset.s?"&start="+v.dataset.s:"");
     f.title=v.querySelector(".pt").textContent;f.allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;
     v.innerHTML="";v.appendChild(f)})})})();
 (function(){document.querySelectorAll(".ser").forEach(function(sr){var g=sr.querySelector(".cg"),pv=sr.querySelector(".pv"),nx=sr.querySelector(".nx"),ct=sr.querySelector(".ctl");if(!g)return;
