@@ -456,13 +456,14 @@ var GH={owner:"mzamanriponn-rgb",repo:"mzamanriponn-rgb.github.io",branch:"main"
       b.addEventListener("click",function(){li.src=it.src;lb.classList.add("on")});g.appendChild(b)})}
   g.style.display="none";
   show(GALLERY);
-  var key="gal:"+GH.repo,c=null;
+  var key="gal2:"+GH.repo,c=null;
   try{c=JSON.parse(sessionStorage.getItem(key)||"null")}catch(e){}
   if(c&&Date.now()-c.t<600000){show(GALLERY.concat(c.l));return}
   fetch("https://api.github.com/repos/"+GH.owner+"/"+GH.repo+"/contents/"+GH.dir+"?ref="+GH.branch)
     .then(function(r){if(!r.ok)throw 0;return r.json()})
     .then(function(a){var l=a.filter(function(f){return f.type==="file"&&/\.(jpe?g|png|webp|gif|avif)$/i.test(f.name)})
-        .sort(function(x,y){return x.name<y.name?-1:1}).map(function(f){return{src:GH.dir+"/"+encodeURIComponent(f.name),cap:""}});
+        .sort(function(x,y){return x.name<y.name?-1:1})
+        .filter(function(f,i,arr){return arr.findIndex(function(o){return o.sha===f.sha})===i}).map(function(f){return{src:GH.dir+"/"+encodeURIComponent(f.name),cap:""}});
       try{sessionStorage.setItem(key,JSON.stringify({t:Date.now(),l:l}))}catch(e){}
       show(GALLERY.concat(l))}).catch(function(){});
 })();
