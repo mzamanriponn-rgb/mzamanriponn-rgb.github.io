@@ -235,6 +235,7 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
 .prs img{display:block;width:100%;height:auto}
 .prsn{margin-top:14px;font-size:.9rem;opacity:.75}
 @media(max-width:640px){.prs{grid-template-columns:1fr}}
+.ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:22px;gap:4px;background:linear-gradient(135deg,#1c2a4d,#0d1428 70%);color:#ffd166;text-align:center}.ph b{font-size:1.5rem}.ph small{color:#cfd8ee;font-size:.85rem}
 </style>
 </head>
 <body>
@@ -425,6 +426,15 @@ footer{padding:34px clamp(20px,6vw,90px);border-top:1px solid var(--line);displa
       <div class="cc"><div class="vid vc" data-v="ihpXX11Wkdk"><span class="pt">পর্ব ৪</span><img alt="" src="https://i.ytimg.com/vi/ihpXX11Wkdk/hqdefault.jpg" onerror="this.style.display='none'"><button class="play" type="button" aria-label="পর্ব ৪ চালান"><i></i></button></div><a href="https://www.youtube.com/watch?v=ihpXX11Wkdk" target="_blank" rel="noopener">ইউটিউবে দেখুন →</a></div>
     </div>
   </div>
+
+  <div class="ser">
+    <div class="sbar rv"><div><h3>প্লেলিস্ট</h3><p class="sub">তিনটি সম্পূর্ণ প্লেলিস্ট</p></div><div class="ctl"><button type="button" class="pv" aria-label="আগের প্লেলিস্ট">‹</button><button type="button" class="nx">আরও দেখুন ›</button></div></div>
+    <div class="cg">
+      <div class="cc"><div class="vid vc" data-l="PL5zW6SESXoICK55UTuBhtob2_bDQZVqIZ"><span class="pt">প্লেলিস্ট ১</span><div class="ph"><b>প্লেলিস্ট ১</b><small>সব পর্ব এখানেই চলবে</small></div><button class="play" type="button" aria-label="প্লেলিস্ট ১ চালান"><i></i></button></div><a href="https://www.youtube.com/playlist?list=PL5zW6SESXoICK55UTuBhtob2_bDQZVqIZ" target="_blank" rel="noopener">ইউটিউবে প্লেলিস্ট দেখুন →</a></div>
+      <div class="cc"><div class="vid vc" data-l="PL5zW6SESXoIADdtdgWzXrTCJ0nH4yVM_S"><span class="pt">প্লেলিস্ট ২</span><div class="ph"><b>প্লেলিস্ট ২</b><small>সব পর্ব এখানেই চলবে</small></div><button class="play" type="button" aria-label="প্লেলিস্ট ২ চালান"><i></i></button></div><a href="https://www.youtube.com/playlist?list=PL5zW6SESXoIADdtdgWzXrTCJ0nH4yVM_S" target="_blank" rel="noopener">ইউটিউবে প্লেলিস্ট দেখুন →</a></div>
+      <div class="cc"><div class="vid vc" data-l="PL5zW6SESXoIDnCtAwp8-wn7qP9QVzjZDz"><span class="pt">প্লেলিস্ট ৩</span><div class="ph"><b>প্লেলিস্ট ৩</b><small>সব পর্ব এখানেই চলবে</small></div><button class="play" type="button" aria-label="প্লেলিস্ট ৩ চালান"><i></i></button></div><a href="https://www.youtube.com/playlist?list=PL5zW6SESXoIDnCtAwp8-wn7qP9QVzjZDz" target="_blank" rel="noopener">ইউটিউবে প্লেলিস্ট দেখুন →</a></div>
+    </div>
+  </div>
 </div></div>
 <div class="ab" id="m-cricket" role="dialog" aria-modal="true" aria-label="ক্রিকেট বিশ্লেষণ"><div class="abp wide"><button class="abx" type="button" data-close aria-label="বন্ধ করুন">×</button><h2>ক্রিকেট বিশ্লেষণ</h2>
   <div class="ser">
@@ -509,7 +519,7 @@ var GH={owner:"mzamanriponn-rgb",repo:"mzamanriponn-rgb.github.io",branch:"main"
 (function(){var vs=[].slice.call(document.querySelectorAll(".vc")),orig=vs.map(function(v){return v.innerHTML});
   vs.forEach(function(v){v.addEventListener("click",function(e){if(v.querySelector("iframe")||!e.target.closest(".play"))return;
     var t=v.querySelector(".pt").textContent,f=document.createElement("iframe");
-    f.src="https://www.youtube-nocookie.com/embed/"+v.dataset.v+"?autoplay=1&rel=0"+(v.dataset.s?"&start="+v.dataset.s:"");
+    f.src=v.dataset.l?"https://www.youtube-nocookie.com/embed/videoseries?list="+v.dataset.l+"&autoplay=1&rel=0":"https://www.youtube-nocookie.com/embed/"+v.dataset.v+"?autoplay=1&rel=0"+(v.dataset.s?"&start="+v.dataset.s:"");
     f.title=t;f.allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;
     v.innerHTML="";v.appendChild(f)})});
   function reset(m){vs.forEach(function(v,i){if(m.contains(v)&&v.querySelector("iframe"))v.innerHTML=orig[i]})}
